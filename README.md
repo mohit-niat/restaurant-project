@@ -50,3 +50,15 @@ GitHub: https://github.com/mohit-niat
 ---
 
 ⭐ If you like this project, consider giving it a star!
+
+
+## 📸 Website Screenshots
+
+### Desktop View
+
+![Restaurant Website Desktop](restaurant-desktop.png)
+
+### Mobile View
+
+![Restaurant Website Mobile](restaurant-mobile.png)
+
